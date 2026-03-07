@@ -1,0 +1,16 @@
+{
+  "name": "swarmlette",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small autonomous drone swarm for coordinated sector-based search",
+  "author": "Chris Lyons",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "prettier": "^3.0.0"
+  }
+}

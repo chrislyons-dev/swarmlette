@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.venvs/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.dmypy.json
+dist/
+build/
+htmlcov/
+.coverage
+coverage.xml
+
+# Node
+node_modules/
+.pnpm-store/
+.next/
+.astro/
+.nuxt/
+dist/
+build/
+*.tsbuildinfo
+
+# Rust
+target/
+
+# Playwright
+playwright-report/
+test-results/
+.playwright/
+blob-report/
+
+# Logs
+*.log
+logs/
+
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Generated files
+*.generated.ts
+*.generated.py
+protocol/python/
+protocol/typescript/
+protocol/rust/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+*.swp
+*.swo
+CLAUDE.md
+/.claude/
+/notes/

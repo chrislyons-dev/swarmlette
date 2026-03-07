@@ -1,0 +1,37 @@
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[manifest]
+members = [
+    "cv",
+    "gnat-agent",
+    "planner-py",
+    "swarmlette",
+    "tools-py",
+]
+
+[[package]]
+name = "cv"
+version = "0.1.0"
+source = { virtual = "cv/python" }
+
+[[package]]
+name = "gnat-agent"
+version = "0.1.0"
+source = { virtual = "gnat-agent/python" }
+
+[[package]]
+name = "planner-py"
+version = "0.1.0"
+source = { virtual = "mission-node/planner-py" }
+
+[[package]]
+name = "swarmlette"
+version = "0.1.0"
+source = { virtual = "." }
+
+[[package]]
+name = "tools-py"
+version = "0.1.0"
+source = { virtual = "tools/python" }

@@ -1,0 +1,4 @@
+[package]
+name = "gnat-agent"
+version.workspace = true
+edition.workspace = true

@@ -1,0 +1,31 @@
+# Normalize line endings to LF on commit
+* text=auto eol=lf
+
+# Explicitly text files
+*.py    text eol=lf
+*.ts    text eol=lf
+*.tsx   text eol=lf
+*.js    text eol=lf
+*.json  text eol=lf
+*.yaml  text eol=lf
+*.yml   text eol=lf
+*.toml  text eol=lf
+*.md    text eol=lf
+*.rs    text eol=lf
+*.sh    text eol=lf
+
+# Binary files — no diffing or line-ending conversion
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary
+*.wasm   binary
+*.bin    binary
+*.tar.gz binary
+*.zip    binary
+
+# Generated lockfiles — treat as text but don't diff
+pnpm-lock.yaml  text eol=lf -diff
+Cargo.lock      text eol=lf -diff
+uv.lock         text eol=lf -diff
