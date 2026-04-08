@@ -1,4 +1,4 @@
-# Swarmlette
+# <img src="./docs/images/swarmlette_logo.png" alt="" height="56" width="56" style="vertical-align:middle"> **Swarmlette**
 
 Swarmlette is a project about small autonomous swarms built from real parts, real software, and a lot of care.
 
